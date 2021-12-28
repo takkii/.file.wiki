@@ -1,6 +1,6 @@
-### ddc_win
+### ddc_win (Windows/Vim/ddc.vim)
 
-_windowsでvim、ddc.vimを使うときの設定ファイル_
+_環境構築_
 
 ```markdown
 # python3 >= 3.10.x downloads
