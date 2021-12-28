@@ -33,6 +33,8 @@ iwr -useb https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim |`
 #### 設定
 
 ```markdown
+cd $HOME
+
 git clone https://github.com/takkii/ddc_win.git
 
 # $HOME/.vimrc
