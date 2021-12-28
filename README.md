@@ -6,6 +6,10 @@ _windowsでvim、ddc.vimを使うときの設定ファイル_
 # python3 >= 3.10.x downloads
 https://www.python.org/downloads/windows/
 
+# Windows環境変数
+PYTHONWARNINGS
+ignore::DeprecationWarning
+
 # vim downloads
 https://github.com/vim/vim-win32-installer/releases
 
