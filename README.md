@@ -3,23 +3,20 @@
 _windowsでvim、ddc.vimを使うときの設定ファイル_
 
 ```markdown
+# python3 >= 3.10.x downloads
+https://www.python.org/downloads/windows/
+
+# vim downloads
 https://github.com/vim/vim-win32-installer/releases
 
 # ダウンロード例
 gvim_8.2.3908_x64.exe
-
 
 # denoをscoopで入れる
 https://scoop.sh/
 
 iwr -useb get.scoop.sh | iex
 scoop install deno
-
-# pythonのインストールは自作、他レポジトリ参照
-
-cd $HOME
-
-git clone https://github.com/takkii/ddc_spring_load.git
 
 # vim-plug
 iwr -useb https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim |`
@@ -36,6 +33,7 @@ iwr -useb https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim |`
 cd $HOME
 
 git clone https://github.com/takkii/ddc_win.git
+git clone https://github.com/takkii/ddc_spring_load.git
 
 # $HOME/.vimrc
 " ddc_win.
