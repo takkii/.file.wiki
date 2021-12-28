@@ -6,6 +6,8 @@ _環境構築_
 # python3 >= 3.10.x downloads
 https://www.python.org/downloads/windows/
 
+※ INSTALL_PATH: C:\Python3
+
 # Windows環境変数
 PYTHONWARNINGS
 ignore::DeprecationWarning
