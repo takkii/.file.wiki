@@ -10,7 +10,7 @@ git@github.com:takkii/ddc_spring_load.git
 
 <s>ddc_win (Windows/Vim/ddc.vim)</s>
 
-_環境構築_
+_環境構築(Win版)_
 
 ```markdown
 # python3 >= 3.10.x downloads
