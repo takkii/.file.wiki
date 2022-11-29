@@ -1,4 +1,14 @@
-### ddc_win (Windows/Vim/ddc.vim)
+### ddc_vimをUNIXで使う設定に変更
+
+```markdown
+git clone git@github.com:takkii/ddc_vim.git
+
+git@github.com:takkii/ddc_spring_load.git
+```
+
+※ 両方の設定ファイルは$HOMEに置いてください。
+
+<s>ddc_win (Windows/Vim/ddc.vim)</s>
 
 _環境構築_
 
