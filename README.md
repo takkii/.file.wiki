@@ -18,8 +18,11 @@ git@github.com:takkii/ddc_spring_load.git
 # Settings.
 ruby neo_win_install.rb
 
-# spring_load settings.
+# spring_load install.
 ruby spring_install.rb
+
+# spring_load delete.
+ruby spring_delete.rb
 
 # Neovim in scoop, folder move.
 ruby lua_folder_move.rb
