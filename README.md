@@ -1,5 +1,11 @@
 ### ddc_vim
 
+- Neovim
+
+- deno
+
+※ Neovim/Denoを依存にします。
+
 ```markdown
 git clone git@github.com:takkii/ddc_vim.git
 
