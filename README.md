@@ -4,7 +4,7 @@
 
 - deno
 
-※ Neovim/Denoを依存にします。
+※ Neovim/Denoに依存します。
 
 ```markdown
 git clone git@github.com:takkii/ddc_vim.git
@@ -12,15 +12,20 @@ git clone git@github.com:takkii/ddc_vim.git
 git@github.com:takkii/ddc_spring_load.git
 ```
 
-or
+#### Windows ENV.
 
 ```markdown
-# Windows env.
+# Settings.
 ruby neo_win_install.rb
 
+# spring_load settings.
 ruby spring_install.rb
+
+# Neovim in scoop, folder move.
+ruby lua_folder_move.rb
+
+# Neovim in scoop, folder delete.
+ruby lua_folder_delete.rb
 ```
 
-※ 設定ファイルは$HOMEに置いてください。
-
-> VimScript/Luaで設定ファイルを書いてあります。
+※ 設定ファイルをLuaに統一しました。
