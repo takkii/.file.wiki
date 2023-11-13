@@ -16,3 +16,5 @@ ruby spring_install.rb
 ```
 
 ※ 設定ファイルは$HOMEに置いてください。
+
+> Neovim/luaの開始位置、全ての設定ファイルをlua化はできませんでした。
