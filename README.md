@@ -4,7 +4,7 @@
 
 - deno
 
-※ Neovim/Denoに依存します。
+※ Depends on neovim and deno
 
 ```markdown
 git clone git@github.com:takkii/ddc_vim.git
@@ -15,23 +15,26 @@ git@github.com:takkii/ddc_spring_load.git
 #### Windows ENV.
 
 ```markdown
-# Settings.
-ruby neo_win_install.rb
+# neovim folder.
+ruby init_install.rb
 
-# spring_load install.
+# neovim folder.
 ruby spring_install.rb
 
-# spring_load delete.
+# neovim folder.
 ruby spring_delete.rb
 
-# Neovim in scoop, folder move.
+# lua folder.
 ruby lua_folder_move.rb
 
-# Neovim in scoop, folder delete.
+# lua folder.
 ruby lua_folder_delete.rb
 
-# Move, Goneovim settings toml file.
-ruby goneovim_settings.rb
+# goneovim folder.
+ruby settings_move.rb
+
+# goneovim folder.
+ruby settings_delete.rb
 ```
 
-※ 設定ファイルをLuaに統一しました。
+※ The settings have been unified to lua.
