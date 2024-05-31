@@ -7,7 +7,7 @@
 ※ Depends on neovim and deno
 
 ```markdown
-git clone git@github.com:takkii/ddc_vim.git
+git clone git@github.com:takkii/.file.git
 
 git@github.com:takkii/ddc_spring_load.git
 ```
