@@ -1,1 +1,1 @@
-Welcome to the ddc_vim [wiki](https://github.com/takkii/ddc_vim/wiki/README)!
+Welcome to the .file [wiki](https://github.com/takkii/.file/wiki/README)!
